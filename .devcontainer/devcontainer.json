@@ -1,0 +1,22 @@
+{
+  "name": "zinger_swerve_controller",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": {
+    "ghcr.io/devcontainers/features/github-cli:1": {},
+    "ghcr.io/devcontainers/features/python:1": {
+      "version": "3.12"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "EditorConfig.EditorConfig",
+        "charliermarsh.ruff",
+        "ms-python.python"
+      ],
+      "settings": {
+        "files.eol": "\n"
+      }
+    }
+  }
+}
